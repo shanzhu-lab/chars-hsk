@@ -1,0 +1,16 @@
+[package]
+name = "chars-hsk-builder"
+description = "Builds the chars-hsk dataset from the lists saved in source/"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[dependencies]
+chars-hsk.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true
